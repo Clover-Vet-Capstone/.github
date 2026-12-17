@@ -1,4 +1,4 @@
-# 🐾 Clover Vet — Final Deliverables
+# 🐾 Capstone Clover Vet — Clovie — Team A26-CS123
 
 Repository ini berisi kumpulan source code, model Machine Learning, dataset, dan dokumentasi pengembangan proyek **Clover Vet** yang dikembangkan sebagai bagian dari program Asah 2026.
 
