@@ -1,183 +1,20 @@
-# 🐾 Clover Vet Capstone Project — A26-CS123
+# 🐾 Clover Vet — Final Deliverables
 
-> **AI-Powered Appointment Booking and Patient Data Management for Clover Vet Pamulang**
+Repository ini berisi kumpulan source code, model Machine Learning, dataset, dan dokumentasi pengembangan proyek **Clover Vet** yang dikembangkan sebagai bagian dari program Asah 2026.
 
-## 📌 About the Project
+## 📌 1. Deskripsi Singkat Proyek
 
-Clover Vet Capstone is a project focused on improving the appointment booking and patient registration process at **Clover Vet Pamulang**.
+**Clover Vet** merupakan solusi digital untuk meningkatkan efisiensi proses booking appointment dan pengelolaan data pasien pada klinik hewan Clover Vet Pamulang.
 
-Currently, the clinic receives appointment bookings through different channels, including WhatsApp with Google Forms and direct walk-in visits with manual data collection. These separate processes create challenges in centralizing booking information and managing appointment records efficiently.
+Proyek ini mengembangkan **WhatsApp AI Chatbot dan Dashboard Admin** yang membantu calon pelanggan memperoleh informasi layanan serta melakukan booking appointment melalui WhatsApp. Data booking yang masuk selanjutnya dapat dikelola dan ditinjau oleh admin melalui dashboard.
 
-To address these challenges, the project proposes an integrated solution consisting of an **AI-powered chatbot** and an **admin dashboard**.
+Sistem ini dikembangkan melalui kolaborasi tiga Learning Path (LP), yaitu:
 
-The chatbot serves as a centralized channel for customers to make appointment bookings and ask initial questions about clinic services. Meanwhile, the admin dashboard helps clinic staff manage and monitor booking information in one place.
+- **Full Stack (FS):** Pengembangan frontend, backend, API, dan database.
+- **AI Engineer (AE):** Pengembangan chatbot dan model Intent Classification untuk mengenali maksud pesan pengguna.
+- **Data Scientist (DS):** Pengolahan data, eksplorasi dataset, preprocessing, dan analisis data pendukung.
 
-By combining **Data Science, AI Engineering, and Full-Stack Development**, this project brings together data-driven insights, AI-powered interactions, and application development into one integrated solution.
-
-## 🎯 Project Objectives
-
-The project aims to:
-
-- Streamline the appointment booking and patient registration process.
-- Centralize customer appointment bookings through an AI-powered chatbot.
-- Assist customers with appointment booking and initial inquiries about clinic services.
-- Improve the consistency and structure of booking data collection.
-- Provide a centralized dashboard for clinic staff to manage and monitor booking information.
-- Apply data analysis and AI model development to support the proposed solution.
-
-## 🔄 Solution Overview
-
-The proposed solution consists of three main components:
-
-### 1. 🤖 Intent Classification & Generative AI
-
-Develops AI capabilities to understand customer messages and support chatbot interactions.
-
-This component includes:
-- Classifying customer messages into relevant intent categories.
-- Identifying customer needs to determine the appropriate conversation flow.
-- Integrating Generative AI to support natural chatbot interactions.
-- Supporting appointment booking and initial customer inquiries about Clover Vet services.
-
-### 2. 📝 Appointment Booking & Data Management
-
-Provides a structured booking process through the AI chatbot.
-
-This component includes:
-- Collecting pet owner information.
-- Collecting pet information.
-- Recording selected treatments or services.
-- Collecting appointment date and time preferences.
-- Checking information completeness and applying the agreed booking rules.
-- Sending successfully processed booking information to the application backend.
-
-### 3. 📊 Admin Dashboard
-
-Provides clinic staff with a centralized interface for managing booking information.
-
-This component includes:
-- Displaying appointment booking records.
-- Viewing booking and patient details.
-- Monitoring appointment statuses.
-- Supporting administrative activities through centralized booking data management.
-
-## 📂 Our Repositories
-
-Each learning path contributes to a different part of the project. The main repository serves as the central overview, while each learning path maintains its own repository for development and documentation.
-
-| Learning Path | Repository | Main Focus |
-|---|---|---|
-| Data Science Specialist | [Data Science Repository](https://github.com/Clover-Vet-Capstone/clover-vet-data-science) | Data preparation, analysis, validation, insights, and recommendations |
-| Gen-AI Engineer | [Gen-AI Repository](https://github.com/Clover-Vet-Capstone/clover-vet-genai-engineer) | Intent classification, Generative AI integration, chatbot development, and model evaluation |
-| AI-Fullstack Developer | [AI-Fullstack Repository](https://github.com/Clover-Vet-Capstone/clover-vet-ai-fullstack) | UI/UX design, frontend, backend, database, and application integration |
-
-## 🛠️ Tech Stack
-
-The project uses the following technologies across its learning paths.
-
-### 📊 Data Science
-
-- Python
-- Pandas and NumPy
-- Matplotlib and Seaborn
-- Scikit-learn
-- Google Colab / Jupyter Notebook
-
-### 🤖 AI Engineering
-
-- Python
-- Scikit-learn
-- TF-IDF
-- Logistic Regression / Linear SVM
-- Joblib
-- Gemini API
-- FastAPI
-- Swagger / OpenAPI
-- pytest
-
-### 💻 Full-Stack Development
-
-- Figma
-- HTML, CSS, and JavaScript
-- React.js
-- Node.js
-- Firebase Firestore
-- Firebase Authentication
-
-## 🗺️ Project Workflow
-
-**Business Understanding → Data Preparation → AI & Application Development → Integration → Testing & Evaluation**
-
-The team works collaboratively throughout the project lifecycle:
-
-1. **Business Understanding:** Identify the clinic's operational challenges and define project requirements.
-2. **Data Preparation:** Prepare, validate, and document the data required for development.
-3. **AI & Application Development:** Develop AI components and build the application based on the defined requirements.
-4. **Integration:** Connect the AI components with the application backend and other system components.
-5. **Testing & Evaluation:** Test the system, evaluate its performance, and improve the implementation based on the results.
-
-## 📦 Key Deliverables
-
-The planned project deliverables include:
-
-### 📊 Data Science
-- Data preparation and analysis documentation.
-- Dataset documentation and data dictionary.
-- Analytical insights to support system development.
-
-### 🤖 AI Engineering
-- Intent classification model and evaluation results.
-- Generative AI integration for chatbot interactions.
-- AI model and API documentation.
-
-### 💻 Full-Stack Development
-- Appointment booking chatbot application.
-- Admin dashboard for booking data monitoring.
-- Application and database implementation.
-
-### 🧪 Integration & Testing
-- Integrated system implementation.
-- Testing and evaluation results.
-- Final project documentation.
-
-*These deliverables represent the planned project outputs and will be updated as development progresses.*
-
-## 📋 Project Scope
-
-The project focuses on the following areas:
-
-- Appointment booking and patient data collection.
-- Centralized appointment booking through an AI-powered chatbot.
-- Intent classification to identify customer request categories.
-- Generative AI integration for chatbot interactions.
-- Admin dashboard for managing and monitoring booking information.
-- Data preparation, analysis, and model evaluation.
-- Application integration, testing, and documentation.
-
-## 🔐 Data Privacy & Security
-
-Data privacy and security are important considerations throughout the project.
-
-- Only authorized and permitted data will be used for development.
-- Sensitive customer and patient information must not be exposed in public repositories.
-- API keys, credentials, and other secrets must not be committed to version control.
-- Dummy or appropriately permitted data may be used for development and testing when real historical data is unavailable.
-
-**Note:** This repository is public. All sensitive data, private credentials, and restricted project materials must remain in the appropriate private repositories or secure storage.
-
-## 🤝 Collaboration
-
-The project is developed collaboratively across three learning paths:
-
-- **Data Science Specialist (DS)**
-- **Gen-AI Engineer (AE)**
-- **AI-Fullstack Developer (FS)**
-
-Each learning path maintains a separate private repository for its relevant code, analysis, implementation, and technical documentation.
-
-This main repository serves as the central project overview and navigation point, providing information about the project objectives, proposed solution, technology stack, workflow, and team contributions.
-
-## 👥 Capstone Team
+## 👥 2. Capstone Team
 
 | Name | Participant ID | Learning Path | Main Responsibility |
 |---|---|---|---|
@@ -188,26 +25,253 @@ This main repository serves as the central project overview and navigation point
 | Ironia Fehibrata Yusri | [FS009B6X0814] | AI-Fullstack Developer | UI/UX design and user experience |
 | Putri Alica Bahdar | [FS009B6X1440] | AI-Fullstack Developer | Frontend development and application integration |
 
-*Replace the placeholders with the actual team information.*
+## 📂 3. Struktur Repository
 
-## 📌 Project Information
+Repository ini menggabungkan hasil pengembangan dari ketiga Learning Path dalam satu struktur direktori.
 
-| Category | Details |
+```text
+Clover-Vet-Final-Deliverables/
+│
+├── FS-Repo/
+│   ├── admin/
+│   ├── pelanggan/
+│   ├── backend/
+│   └── README.md
+│
+├── AE-Repo/
+│   ├── clovervet-chatbot/
+│   ├── intent-classification/
+│   └── README.md
+│
+├── DS-Repo/
+│   ├── data/
+│   ├── notebooks/
+│   ├── dashboard/
+│   └── README.md
+│
+└── README.md
+```
+
+| Learning Path | Repository | Main Focus |
+|---|---|---|
+| Data Science Specialist | [Data Science Repository](https://github.com/Clover-Vet-Capstone/clover-vet-data-science) | Data preparation, analysis, validation, insights, and recommendations |
+| Gen-AI Engineer | [Gen-AI Repository](https://github.com/Clover-Vet-Capstone/clover-vet-genai-engineer) | Intent classification, Generative AI integration, chatbot development, and model evaluation |
+| AI-Fullstack Developer | [AI-Fullstack Repository](https://github.com/Clover-Vet-Capstone/clover-vet-ai-fullstack) | UI/UX design, frontend, backend, database, and application integration |
+
+## ⚙️ 4. Petunjuk Setup Environment
+
+Sebelum menjalankan aplikasi, pastikan perangkat telah memiliki beberapa kebutuhan berikut.
+
+### 4.1. Prasyarat
+
+| Komponen | Keterangan |
 |---|---|
-| **Project** | Clover Vet Capstone |
-| **Project Code** | A26-CS123 |
-| **Business Partner** | Clover Vet Pamulang |
-| **Project Focus** | Appointment Booking and Patient Data Management |
-| **Project Type** | AI-Powered Application Development |
-| **Repository** | Main Project Repository |
+| Node.js dan npm | Menjalankan frontend dan backend |
+| Python | Menjalankan chatbot dan model Machine Learning |
+| PostgreSQL | Database aplikasi |
+| Git | Mengelola source code |
+| Web Browser | Mengakses Dashboard Admin |
 
-## 🔒 Repository Access
+### 4.2. Persiapan Frontend dan Backend (FS)
 
-This repository is publicly accessible and serves as the main source of project information.
+1. Masuk ke direktori backend.
 
-The Data Science, AI Engineering, and Full-Stack Development repositories are maintained separately as private repositories for authorized team members.
+   ```bash
+   cd FS-Repo/backend
+   ```
+
+2. Instal seluruh dependency.
+
+   ```bash
+   npm install
+   ```
+
+3. Siapkan file konfigurasi environment berdasarkan `.env.example` yang tersedia.
+
+   ```bash
+   cp .env.example .env
+   ```
+
+4. Sesuaikan konfigurasi database dan variabel environment lainnya dengan lingkungan lokal.
+
+5. Ulangi instalasi dependency pada direktori frontend.
+
+   ```bash
+   cd ../frontend
+   npm install
+   ```
+
+**Catatan:** Langkah-langkah di atas merupakan gambaran umum persiapan frontend dan backend. Untuk petunjuk setup environment secara lengkap, termasuk konfigurasi dan kebutuhan masing-masing komponen, silakan merujuk pada README di direktori FS.
+
+📖 [Lihat README Full Stack (FS)](https://github.com/Clover-Vet-Capstone/clover-vet-ai-fullstack.git)
+
+### 4.3. Persiapan Chatbot dan Model (AE)
+
+1. Masuk ke direktori chatbot.
+
+   ```bash
+   cd AE-Repo/clovervet-chatbot
+   ```
+
+2. Buat virtual environment Python.
+
+   ```bash
+   python -m venv chatbot_venv
+   ```
+
+3. Aktifkan virtual environment.
+
+   **Windows:**
+   ```bash
+   chatbot_venv\Scripts\activate
+   ```
+
+   **Linux/macOS:**
+   ```bash
+   source chatbot_venv/bin/activate
+   ```
+
+4. Instal dependency Python.
+
+   ```bash
+   pip install -r requirements.txt
+   ```
+
+5. Siapkan konfigurasi environment berdasarkan `.env.example` apabila tersedia.
+
+6. Pastikan file model Intent Classification `best_model.joblib` tersedia pada direktori yang digunakan oleh chatbot.
+
+### 4.4. Persiapan Data Science (DS)
+
+Untuk menjalankan notebook dan proses analisis data:
+
+1. Masuk ke direktori DS.
+
+   ```bash
+   cd DS-Repo
+   ```
+
+2. Buat virtual environment Python.
+
+   ```bash
+   python -m venv ds_venv
+   ```
+
+3. Aktifkan virtual environment.
+
+4. Instal dependency sesuai kebutuhan proyek.
+
+   ```bash
+   pip install -r requirements.txt
+   ```
+
+5. Jalankan notebook menggunakan Jupyter Notebook atau JupyterLab.
+
+## 🤖 5. Tautan Model Machine Learning
+
+Proyek ini menggunakan model **Intent Classification** untuk mengidentifikasi maksud pesan pengguna pada WhatsApp AI Chatbot.
+
+Model yang digunakan:
+
+| Informasi | Keterangan |
+|---|---|
+| Nama Model | Linear Support Vector Classifier (Linear SVC) |
+| Representasi Fitur | TF-IDF |
+| Format Model | `.joblib` |
+| Nama File | `best_model.joblib` |
+
+### Unduh Model
+
+Model dapat diperoleh melalui tautan berikut:
+
+- **Model Intent Classification:** [Model Intent Classification](https://drive.google.com/drive/folders/1zHSpO72yvBVd0vh8ZQo4KwfzFmfJJNyn?usp=sharing)
+
+Apabila model sudah disertakan di dalam repository, file dapat langsung digunakan tanpa perlu mengunduhnya secara terpisah.
+
+### Memuat Model
+
+Model dimuat secara lokal oleh chatbot menggunakan library Joblib.
+
+Contoh pemuatan model:
+
+```python
+import joblib
+
+model = joblib.load("path/to/best_model.joblib")
+```
+
+Model tidak memerlukan layanan API klasifikasi terpisah karena proses pemuatan dan prediksi dilakukan langsung di dalam proses chatbot.
+
+## 🚀 6. Cara Menjalankan Aplikasi
+
+Aplikasi dijalankan secara lokal dengan menjalankan frontend, backend, dan chatbot sesuai kebutuhan sistem.
+
+Pastikan database PostgreSQL telah aktif dan konfigurasi koneksi sudah sesuai sebelum menjalankan aplikasi.
+
+### 6.1. Menjalankan Backend
+
+Buka terminal pada direktori backend.
+
+```bash
+cd FS-Repo/backend
+npm run dev
+```
+
+Backend akan berjalan sesuai konfigurasi port yang telah ditentukan.
+
+### 6.2. Menjalankan Chatbot
+
+Buka terminal baru dan aktifkan virtual environment chatbot.
+
+```bash
+cd AE-Repo/clovervet-chatbot
+```
+
+Jalankan server chatbot menggunakan FastAPI.
+
+```bash
+uvicorn server:app --reload
+```
+
+Chatbot akan memuat model Intent Classification secara lokal ketika proses aplikasi diinisialisasi.
+
+*Pastikan nama modul dan objek FastAPI sesuai dengan implementasi aktual pada repository.*
+
+### 6.3. Menjalankan Frontend
+
+Buka terminal baru pada direktori frontend.
+
+```bash
+cd FS-Repo/frontend
+npm run dev
+```
+
+Setelah berhasil dijalankan, buka alamat lokal yang ditampilkan oleh terminal menggunakan web browser.
+
+### 6.4. Menjalankan Data Science (Opsional)
+
+Notebook Data Science dapat dijalankan secara terpisah untuk melihat proses eksplorasi data, preprocessing, dan analisis yang telah dilakukan.
+
+```bash
+cd DS-Repo
+jupyter notebook
+```
+
+Komponen Data Science tidak perlu dijalankan bersamaan dengan aplikasi utama apabila hanya digunakan untuk dokumentasi dan analisis data.
+
+## 📝 7. Catatan
+
+- Pastikan seluruh dependency telah terinstal sebelum menjalankan masing-masing komponen.
+- Sesuaikan konfigurasi environment dengan kebutuhan lokal.
+- Jangan membagikan file `.env` yang berisi API key, password, atau kredensial lainnya.
+- Pastikan database PostgreSQL dan layanan pendukung yang dibutuhkan telah aktif.
+- Model Machine Learning harus tersedia pada lokasi yang sesuai dengan konfigurasi chatbot.
 
 ---
+
+**Clover Vet Capstone Team — CC26-PSU025**
+
+*Asah 2026*
 
 <p align="center">
   🐾 <b>Clover Vet Capstone Project</b><br>
